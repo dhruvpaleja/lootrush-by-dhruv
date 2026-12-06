@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* tokens from lootrush.com computed styles */
+@theme {
+  --color-void: #05050c;
+  --color-panel: #1c1c29;
+  --color-violet: #7331ff;
+  --color-lilac: #c8c8d7;
+  --color-paper: #f3f3f3;
+  --color-ink: #0b0b12;
+  --color-mute: #6b6b7b;
+  --color-mint: #2fd28a;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+}
+
+html { background: #fff; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--color-violet); color: #fff; }
+:focus-visible { outline: 3px solid var(--color-violet); outline-offset: 3px; border-radius: 8px; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
